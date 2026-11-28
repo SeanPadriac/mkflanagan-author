@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.K. Flanagan | Official Author Website</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f5f7;
+            font-family: Georgia, Times, serif;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        header {
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Full-Width Slim Black Top Banner */
+        .top-banner {
+            width: 100%;
+            background-color: #000000;
+            color: #ffffff;
+            padding: 12px 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .author-name {
+            font-size: 3rem;
+            font-weight: normal;
+            letter-spacing: 4px;
+            margin: 0;
+            text-transform: uppercase;
+            color: #ffffff;
+            line-height: 1.2;
+        }
+
+        /* Crisp White Navigation Menu Bar */
+        nav {
+            background-color: #ffffff;
+            padding: 16px 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: #333333;
+            text-decoration: none;
+            font-size: 1.15rem;
+            letter-spacing: 1px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a:focus {
+            color: #00897b;
+            border-bottom: 2px solid #00897b;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+            min-height: 60vh;
+        }
+
+        .page-section {
+            display: none;
+        }
+
+        #home {
+            display: block;
+        }
+
+        body:has(#books:target) #home,
+        body:has(#tir-na-nog:target) #home,
+        body:has(#about:target) #home,
+        body:has(#contact:target) #home {
+            display: none;
+        }
+
+        .page-section:target {
+            display: block;
+        }
+
+        body:not(:has(.page-section:target)) nav a[href="#home"],
+        body:has(#home:target) nav a[href="#home"],
+        body:has(#books:target) nav a[href="#books"],
+        body:has(#tir-na-nog:target) nav a[href="#tir-na-nog"],
+        body:has(#about:target) nav a[href="#about"],
+        body:has(#contact:target) nav a[href="#contact"] {
+            color: #00897b;
+            border-bottom: 2px solid #00897b;
+            font-weight: bold;
+        }
+
+        .content-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .column-left {
+            flex: 0 0 300px;
+        }
+
+        .column-left img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .column-right {
+            flex: 1;
+        }
+
+        .full-width-section {
+            width: 100%;
+            margin-top: 20px;
+            margin-bottom: 60px;
+        }
+
+        h2, h3 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: #00897b;
+            border-bottom: 1px solid rgba(0, 137, 123, 0.25);
+            padding-bottom: 8px;
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        h3 {
+            font-size: 1.65rem;
+        }
+
+        p {
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+        }
+
+        .social-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .social-list li {
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .social-list a,
+        .contact-link {
+            color: #00897b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .social-list a:hover,
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+            color: #666666;
+            margin-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        @media (max-width: 768px) {
+            .author-name {
+                font-size: 2.1rem;
+            }
+            nav ul {
+                gap: 18px;
+            }
+            .content-row {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+            .column-left {
+                flex: 0 0 250px;
+                width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="top-banner">
+            <h1 class="author-name">M.K. FLANAGAN</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#tir-na-nog">Tir Na Nog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME PAGE -->
+        <section id="home" class="page-section">
+            <div class="content-row">
+                <div class="column-left">
+                    <img src="images/author-photo.jpg" alt="M.K. Flanagan Biography Photo">
+                </div>
+                <div class="column-right">
+                    <h2>About Michelle</h2>
+                    <p>Welcome to the official informational portal for author and artist M.K. Flanagan. This space is dedicated to exploring deep storytelling, vibrant visual arts, and educational resources.</p>
+                </div>
+            </div>
+
+            <div class="content-row">
+                <div class="column-left">
+                    <img src="images/book-cover.jpg" alt="The Edge of Equinox Book Cover">
+                </div>
+                <div class="column-right">
+                    <h3>Introducing The New Novel: The Edge of Equinox</h3>
+                    <p>Step into an extraordinary new journey where the boundaries of our world begin to blur. This book unfurls a vibrant tapestry of fiction and deep adventure, setting the stage for a memorable exploring experience.</p>
+                    <p>Within these pages, we will explore the ancient mythical lore of Tir Na Nog. Prepare to uncover lost legends, mystical landscapes, and timeless backgrounds interwoven directly into the fabric of the story.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKS PAGE -->
+        <section id="books" class="page-section">
+            <div class="content-row">
+                <div class="column-left">
+                    <img src="images/book-cover.jpg" alt="The Edge of Equinox Book Cover">
+                </div>
+                <div class="column-right">
+                    <h2>The Edge of Equinox</h2>
+                    <p>Step into an extraordinary new journey where the boundaries of our world begin to blur. Explore the deeper elements of the story below.</p>
+                    
+                    <h3>Epilogue</h3>
+                    <p>Add your Epilogue preview, teaser excerpt, or closing reflections for <em>The Edge of Equinox</em> in this section.</p>
+
+                    <h3>Characters</h3>
+                    <p>Introduce your readers to the central figures, heroes, and mythical beings who bring the story to life.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIR NA NOG PAGE -->
+        <section id="tir-na-nog" class="page-section">
+            <div class="content-row">
+                <div class="column-left">
+                    <img src="images/castle-picture.jpg" alt="Ancient Castle of Tir Na Nog">
+                </div>
+                <div class="column-right">
+                    <h2>The Mythic Realm</h2>
+                    <p>Welcome to the historical lore study space for Tir Na Nog, the legendary Irish land of eternal youth, beauty, and abundance. In the stories written by M.K. Flanagan, this realm serves as an anchor between ancient histories and timeless adventures.</p>
+                    <p>Explore below to read the comprehensive overview of the settings, climates, and deep background mythologies that govern this magical place.</p>
+                </div>
+            </div>
+
+            <div class="full-width-section">
+                <h3>Chronicles of the Land of the Young</h3>
+                <p>In traditional Celtic folklore, Tír na nÓg is depicted as an otherworldly paradise inhabited by the Tuatha Dé Danann. It is a place situated far beyond the western edges of maps, reachable only by crossing the vast path of the sea on a magical white steed or by descending into subterranean mounds. Within this domain, time operates under a different set of rules; illness and aging do not exist, and centuries pass by like gentle, fleeting afternoons.</p>
+                <p>The visual landscapes are painted with eternal springtime colors. Shimmering castles rise from evergreen forests, and rivers flow with pure amber currents. In this portal, we track how these ancient fairy legends evolve inside modern fantasy writing, cataloging the kingdoms, geographical features, and factions that interact across our stories' maps.</p>
